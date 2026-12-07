@@ -81,7 +81,7 @@ dropping (< 40px), blank-line collapsing.
 - **Math in PDFs** is extracted as plain glyph text and often garbles — a
   limitation of lightweight text extraction. EPUB math (MathML) converts
   properly to `$...$` / `$$...$$` LaTeX. If you need faithful PDF math, plug a
-  heavier ML engine (e.g. marker) into the `PDF_ENGINES` registry in
+  heavier ML engine (e.g. `marker`) into the `PDF_ENGINES` registry in
   `cli.py` — the `Engine` protocol in `models.py` is the seam.
 - **PDF chapters split at page granularity**: a chapter starting mid-page keeps
   that page's leading lines. Harmless for retrieval.
