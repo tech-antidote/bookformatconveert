@@ -6,7 +6,7 @@ Convert EPUB and PDF books into clean, chapter-split Markdown for AI ingestion
 Each book becomes a folder of per-chapter markdown files with YAML frontmatter,
 a `manifest.json` index, and extracted images:
 
-```
+```text
 converted/
 └── clean-code/
     ├── manifest.json          # book meta, source SHA256, ordered chapter list
